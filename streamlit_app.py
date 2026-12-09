@@ -42,4 +42,4 @@ if time_to_insert:
 import requests
 url = "https" + chr(58) + "//my.smoothiefroot" + ".com/api/fruit/watermelon"
 smoothiefroot_response = requests.get(url)
-st.text(smoothiefroot_response)
+st.text(smoothiefroot_response.json())
